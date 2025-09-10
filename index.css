@@ -1,0 +1,355 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f4f9;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: #0077b6;
+  color: #fff;
+  padding: 10px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* permet d’éviter que le dernier lien disparaisse */
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px; /* plus d’espace entre les liens */
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: color 0.3s, background 0.3s;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  color: #90e0ef;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.section {
+  padding: 100px 20px 40px;
+  text-align: center;
+}
+
+.accueil {
+  background: linear-gradient(to right, #0077b6, #00b4d8);
+  color: #fff;
+  padding: 120px 20px 80px;
+}
+
+.accueil h2 {
+  font-size: 2rem;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #023e8a;
+}
+
+#resultat {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  margin: 40px auto;
+  width: 80%;
+  background: #ddd;
+}
+
+footer {
+  background: #023e8a;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ---------------------- Style global ---------------------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f4f9;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: #0077b6;
+  color: #fff;
+  padding: 10px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: color 0.3s, background 0.3s;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  color: #90e0ef;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ---------------------- Sections ---------------------- */
+.section {
+  padding: 100px 20px 40px;
+  text-align: center;
+}
+
+.accueil {
+  background: linear-gradient(to right, #0077b6, #00b4d8);
+  color: #fff;
+  padding: 120px 20px 80px;
+}
+
+.accueil h2 {
+  font-size: 2rem;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #023e8a;
+}
+
+#resultat {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  margin: 40px auto;
+  width: 80%;
+  background: #ddd;
+}
+
+footer {
+  background: #023e8a;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ---------------------- Responsive ---------------------- */
+
+/* Tablette : max 1024px */
+@media (max-width: 1024px) {
+  .nav-links {
+    gap: 15px;
+  }
+  .accueil h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Mobile : max 768px */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column; /* Logo en haut, menu en bas */
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column; /* Liens en colonne */
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+  }
+
+  input {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* Petit mobile : max 480px */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .accueil h2 {
+    font-size: 1.4rem;
+  }
+
+  button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+
+/* ... styles déjà présents ... */
+
+/* Bouton hamburger caché par défaut (visible seulement en mobile) */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+  user-select: none;
+}
+
+/* Mobile : max 768px */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .hamburger {
+    display: block; /* le hamburger apparaît */
+  }
+
+  .nav-links {
+    display: none; /* caché par défaut */
+    flex-direction: column;
+    width: 100%;
+    background: #0077b6;
+    margin-top: 10px;
+    border-radius: 8px;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  /* Quand on active le menu */
+  .nav-links.active {
+    display: flex;
+  }
+}

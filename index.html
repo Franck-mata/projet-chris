@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculateur de Vitesse</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+  <nav class="navbar">
+    <h1 class="logo">Calculateur de Vitesse</h1>
+
+    <!-- Bouton hamburger -->
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#conversion">Conversion</a></li>
+      <li><a href="#application">Application</a></li>
+      <li><a href="#apropos">À propos</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <section id="accueil" class="section accueil">
+    <div class="content">
+      <h2>Bienvenue sur le site éducatif du calcul de vitesse</h2>
+      <p>
+        Ce site a été créé dans un but pédagogique afin d’aider les étudiants et passionnés de sciences
+        à comprendre les notions de base liées à la vitesse, la distance et le temps.  
+      </p>
+      <p>
+        <strong>But :</strong> Expliquer de manière simple et intuitive comment calculer une vitesse et la convertir selon différentes unités.  
+      </p>
+      <p>
+        <strong>Rôle :</strong> Fournir un outil pratique et interactif permettant d’effectuer des calculs rapides et fiables.  
+      </p>
+      <p>
+        <strong>Compétences développées :</strong> Maîtrise des conversions d’unités, compréhension des relations entre vitesse, distance et temps.  
+      </p>
+      <p>
+        Ce site a été conçu pour répondre au besoin d’apprentissage interactif, alliant théorie et pratique grâce à une petite application intégrée.
+      </p>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="conversion" class="section conversion">
+    <h2>Conversion et Définitions</h2>
+    <p><strong>Vitesse :</strong> C’est le rapport entre la distance parcourue et le temps mis pour la parcourir. Elle indique la rapidité d’un mouvement.</p>
+    <p><strong>Distance :</strong> C’est la longueur totale d’un trajet ou d’un parcours, mesurée généralement en kilomètres (km) ou en mètres (m).</p>
+    <p><strong>Temps :</strong> C’est la durée nécessaire pour parcourir une distance donnée, exprimée en heures (h), minutes (min) ou secondes (s).</p>
+    
+    <h3>Conversions importantes :</h3>
+    <p>1 km = 1000 m</p>
+    <p>1 h = 3600 s</p>
+    <p>1 km/h ≈ 0,27778 m/s</p>
+    <p>1 m/s ≈ 3,6 km/h</p>
+  </section>
+
+  <hr>
+
+  <section id="application" class="section application">
+    <h2>Application de calcul</h2>
+    <p>Entrez une distance (en km) et un temps (en heures) pour calculer la vitesse :</p>
+    <form id="calcForm">
+      <input type="number" id="distance" placeholder="Distance (km)" required>
+      <input type="number" id="temps" placeholder="Temps (h)" required>
+      <button type="submit">Calculer</button>
+    </form>
+    <div id="resultat"></div>
+  </section>
+
+  <hr>
+
+  <section id="apropos" class="section apropos">
+    <h2>À propos</h2>
+    <p>
+      Ce site a été créé dans le cadre d’un projet éducatif.  
+      Il explique les bases du calcul et de la conversion de vitesse et propose une petite application en ligne
+      pour mettre en pratique les notions étudiées.  
+      Son objectif est de faciliter l’apprentissage des conversions et du lien fondamental entre distance, temps et vitesse.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Calculateur de Vitesse - Projet éducatif</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
